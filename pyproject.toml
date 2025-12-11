@@ -1,0 +1,17 @@
+[project]
+name = "sketchgroup"
+version = "0.1.0"
+description = "similar to localtunel, feachered with a lot of stuff, addressed to be bypass cheat, abuse way of amature censorship and intented to be in some way secured weaker then unbeaten strongholds like wireguard intranets, but it should be more as mass attracted into developement then special unit advanced profesional overkill."
+readme = "README.md"
+authors = [
+    { name = "Sett Sarverott A.A.B.", email = "sarverott@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+sketchgroup = "sketchgroup:main"
+
+[build-system]
+requires = ["flit_core>=3.2,<4"]
+build-backend = "flit_core.buildapi"
