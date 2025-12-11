@@ -6,6 +6,14 @@ vars:
   GREETING: Hello, World!
 
 tasks:
+  reporoutines:
+    cmds:
+      - git fetch
+      - git pull
+      - uv update
+      - uv sync
+      - uv lock
+      - uv run python -m flit.tomlify
   default:
     cmds:
       - echo "{{.GREETING}}"
