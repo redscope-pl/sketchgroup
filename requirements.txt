@@ -1593,9 +1593,9 @@ langgraph==1.0.4 \
     # via
     #   langchain
     #   sketchgroup
-langgraph-checkpoint==3.0.1 \
-    --hash=sha256:59222f875f85186a22c494aedc65c4e985a3df27e696e5016ba0b98a5ed2cee0 \
-    --hash=sha256:9b04a8d0edc0474ce4eaf30c5d731cee38f11ddff50a6177eead95b5c4e4220b
+langgraph-checkpoint==4.0.0 \
+    --hash=sha256:3fa9b2635a7c5ac28b338f631abf6a030c3b508b7b9ce17c22611513b589c784 \
+    --hash=sha256:814d1bd050fac029476558d8e68d87bce9009a0262d04a2c14b918255954a624
     # via
     #   langgraph
     #   langgraph-prebuilt
